@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdfworker"
+version = "0.1.0"
+description = "Standalone AGPL PDF utility CLI (rasterize / page-ops / form-fill) invoked at arm's length by other services."
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-or-later" }
+dependencies = [
+    "PyMuPDF>=1.27.2.3",
+]
+
+[project.scripts]
+pdfworker = "pdfworker.cli:main"
+
+[tool.setuptools]
+packages = ["pdfworker"]
